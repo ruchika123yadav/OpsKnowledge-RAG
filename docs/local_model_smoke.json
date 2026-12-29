@@ -1,0 +1,9 @@
+{
+  "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+  "engine": "llama-cpp-python local OpenAI-compatible server",
+  "status": "answered",
+  "answer": "Delta MERGE on the composite key prevents replay from inserting duplicate facts. [S1]",
+  "sources": [
+    "duplicates.md"
+  ]
+}

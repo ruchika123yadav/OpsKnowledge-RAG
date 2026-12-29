@@ -1,0 +1,61 @@
+{
+  "correct": 7,
+  "total": 7,
+  "cases": [
+    {
+      "query": "What should I do when warehouse freshness alert triggers?",
+      "expected": "freshness.md",
+      "found": [
+        "freshness.md"
+      ],
+      "pass": true
+    },
+    {
+      "query": "How should renamed primary keys be handled in a schema change?",
+      "expected": "schema.md",
+      "found": [
+        "schema.md"
+      ],
+      "pass": true
+    },
+    {
+      "query": "How do I prevent duplicate orders on replay?",
+      "expected": "duplicates.md",
+      "found": [
+        "duplicates.md"
+      ],
+      "pass": true
+    },
+    {
+      "query": "What should happen if a service credential was disclosed?",
+      "expected": "access.md",
+      "found": [
+        "access.md"
+      ],
+      "pass": true
+    },
+    {
+      "query": "Where do late streaming events go beyond watermark?",
+      "expected": "late_events.md",
+      "found": [
+        "late_events.md",
+        "freshness.md"
+      ],
+      "pass": true
+    },
+    {
+      "query": "How should source counts and accepted rejected counts reconcile?",
+      "expected": "reconciliation.md",
+      "found": [
+        "reconciliation.md"
+      ],
+      "pass": true
+    },
+    {
+      "query": "What is the capital of Iceland?",
+      "expected": null,
+      "found": [],
+      "pass": true
+    }
+  ]
+}
