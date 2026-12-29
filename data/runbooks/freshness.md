@@ -1,0 +1,2 @@
+# Warehouse freshness incident
+A freshness alert triggers when the curated sales table has not received a new batch for 90 minutes. Check the upstream ingestion run and its last successful watermark. If the source file arrived late, replay that specific missing partition. Do not advance the watermark until reconciliation passes. Notify the data platform owner after two consecutive failed attempts.

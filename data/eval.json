@@ -1,0 +1,9 @@
+[
+ {"query":"What should I do when warehouse freshness alert triggers?","source":"freshness.md"},
+ {"query":"How should renamed primary keys be handled in a schema change?","source":"schema.md"},
+ {"query":"How do I prevent duplicate orders on replay?","source":"duplicates.md"},
+ {"query":"What should happen if a service credential was disclosed?","source":"access.md"},
+ {"query":"Where do late streaming events go beyond watermark?","source":"late_events.md"},
+ {"query":"How should source counts and accepted rejected counts reconcile?","source":"reconciliation.md"},
+ {"query":"What is the capital of Iceland?","source":null}
+]
